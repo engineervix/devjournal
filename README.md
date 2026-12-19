@@ -1,5 +1,10 @@
 # DevJournal
 
+> [!IMPORTANT]
+> **This project is archived and no longer maintained** (December 2026).
+>
+> I've moved my notes to plain markdown files managed with [nb](https://github.com/xwmx/nb), so I no longer run DevJournal or the `devlog` CLI. The repository will remain here for reference, but it's not gonna get any updates, dependency bumps or security fixes. Issues and pull requests won't be reviewed.
+
 A modern developer journal application built with [AdonisJS](https://adonisjs.com/), designed to help developers track their learning journey, code snippets, debugging sessions, and achievements.
 
 [![Node v24](https://img.shields.io/badge/Node-v24-teal.svg)](https://nodejs.org/en/blog/release/v24.0.0)
